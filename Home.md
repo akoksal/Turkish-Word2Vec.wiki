@@ -1,5 +1,5 @@
 # English
-This tutorial introduces how to train word2vec model with gensim library using Turkish Wikipedia pages. It also includes pretrained turkish word2vec model.
+This tutorial introduces how to train word2vec model with gensim library using Turkish Wikipedia pages. It also includes pretrained turkish word2vec model.<br>
 [1. Prerequisites](https://github.com/akoksal/Turkish-Word2Vec/wiki/1.-Prerequisites)<br>
 [2. Getting the Corpus](https://github.com/akoksal/Turkish-Word2Vec/wiki/2.-Getting-the-Corpus)<br>
 [3. Preprocessing the Corpus](https://github.com/akoksal/Turkish-Word2Vec/wiki/3.-Preprocessing-the-Corpus)<br>
@@ -8,9 +8,9 @@ This tutorial introduces how to train word2vec model with gensim library using T
 
 ### About
 I am an almost graduated Computer Engineering student from Bogazici University. You can reach me at abdullatifkoksal[at]gmail[dot]com. Here is my very inactive [twitter address](https://twitter.com/alkksl).
-
+<br>
 # Türkçe
-Bu çalışma Wikipedia'daki Türkçe makalelerden Türkçe word2vec modelinin nasıl çıkarılabileceğini anlatmak için yapılmıştır. Aynı zamanda eğitilmiş Türkçe word2vec modelini indirip kullanabilirsiniz.
+Bu çalışma Wikipedia'daki Türkçe makalelerden Türkçe word2vec modelinin nasıl çıkarılabileceğini anlatmak için yapılmıştır. Aynı zamanda eğitilmiş Türkçe word2vec modelini indirip kullanabilirsiniz.<br>
 [1. Gereksinimler](https://github.com/akoksal/Turkish-Word2Vec/wiki/1.-Gereksinimler)<br>
 [2. Derlemi Edinmek](https://github.com/akoksal/Turkish-Word2Vec/wiki/2.-Derlemi-Edinmek)<br>
 [3. Derlemi Düzenlemek](https://github.com/akoksal/Turkish-Word2Vec/wiki/3.-Derlemi-D%C3%BCzenlemek)<br>
