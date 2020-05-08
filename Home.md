@@ -7,7 +7,7 @@ This tutorial introduces how to train word2vec model with gensim library using T
 [5. Using Word2Vec Model and Examples](https://github.com/akoksal/Turkish-Word2Vec/wiki/5.-Using-Word2Vec-Model-and-Examples)<br>
 
 ### About
-I am an almost graduated Computer Engineering student from Bogazici University. You can reach me at abdullatifkoksal[at]gmail[dot]com. Here is my very inactive [twitter address](https://twitter.com/alkksl).
+I am an almost graduated Computer Engineering student from Bogazici University. You can reach me at abdullatifkoksal[at]gmail[dot]com. Check out my blog for more NLP content: [akoksal.com](https://akoksal.com/). Also here is my very inactive [twitter address](https://twitter.com/alkksl).
 <br>
 # Türkçe
 Bu çalışma Wikipedia'daki Türkçe makalelerden Türkçe word2vec modelinin nasıl çıkarılabileceğini anlatmak için yapılmıştır. Aynı zamanda eğitilmiş Türkçe word2vec modelini indirip kullanabilirsiniz.<br>
@@ -18,4 +18,4 @@ Bu çalışma Wikipedia'daki Türkçe makalelerden Türkçe word2vec modelinin n
 [5. Word2Vec Modelini Kullanmak/Örnekler](https://github.com/akoksal/Turkish-Word2Vec/wiki/5.-Word2Vec-Modelini-Kullanmak-%C3%96rnekler)<br>
 
 ### Hakkımda
-Boğaziçi Üniversitesi Bilgisayar Mühendisliği'nden 2018 Haziran'da mezun oluyorum. Bana ulaşmak isterseniz mail atabilirsiniz: abdullatifkoksal[at]gmail[nokta]com. Çok az kullandığım [twitter adresim](https://twitter.com/alkksl).
+Boğaziçi Üniversitesi Bilgisayar Mühendisliği'nden 2018 Haziran'da mezun oluyorum. Bana ulaşmak isterseniz mail atabilirsiniz: abdullatifkoksal[at]gmail[nokta]com. Doğal Dil İşleme'yle alakalı İngilizce yazılarım için bloguma bakabilirsiniz: [akoksal.com](https://akoksal.com/). Çok az kullandığım [twitter adresim](https://twitter.com/alkksl).
